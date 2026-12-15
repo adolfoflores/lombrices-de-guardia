@@ -42,7 +42,7 @@
     "playwright": "^1.64.1",
     "vite": "^7.3.8",
     "prettier": "3.9.10",
-    "eslint": "10.15.0",
+    "eslint": "10.16.0",
     "globals": "17.14.0"
   },
   "license": "MIT",
